@@ -2,6 +2,8 @@
 
 Software for the lab's 512-channel recording and stimulation setup: watch, record, stimulate and view the chip.
 
+**Download page: https://hw116-byte.github.io/LabTool/**
+
 ## Download
 
 | | | |
