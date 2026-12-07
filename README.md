@@ -11,7 +11,7 @@ Software for the lab's 512-channel recording and stimulation setup: watch, recor
 | **Mac** | [**Download for Mac**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip) | 121 MB · Apple silicon (Intel works, needs internet to install) |
 | **Windows** | [**Download for Windows**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip) | 108 MB · Windows 10/11, 64-bit |
 
-V1 · built 7 Dec 2026, 14:26 CST. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
+V0.12.7.26 · 7 Dec 2026. New in the Mac app: a Spike threshold setting under Display options (times the noise, or a set value in µV). The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
 
 ## Install on a Mac
 
