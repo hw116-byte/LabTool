@@ -4,185 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab Tools · Download</title>
-<meta name="description" content="Lab Tools for the 512-channel recording and stimulation chip. Download for Mac or Windows.">
+<meta name="description" content="Lab Tools for the 512-channel chip. Download for Mac or Windows.">
 <link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{--ink:#172a32;--muted:#53656b;--accent:#126a71;--accent-dark:#0b4a50;--line:#e0e6e7;--edge:#c8d3d6;--page:#edf0ef;--tint:#f6faf9}
-*{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
-a{color:var(--accent);text-underline-offset:3px}
-.bar{height:54px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:10;font-size:14px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--accent);text-decoration:none}
-.brand img{width:26px;height:26px}
-.bar nav{display:flex;gap:22px}
-.bar nav a{color:var(--muted);text-decoration:none}
-.bar nav a:hover{color:var(--accent)}
-main{max-width:1180px;margin:0 auto;background:#fff;padding:56px 56px 40px;min-height:calc(100vh - 54px)}
-h1{font-size:46px;font-weight:600;letter-spacing:-1px;line-height:1.1;margin:0}
-.lead{font-size:19px;color:var(--muted);margin:14px 0 0;max-width:720px}
-.version{display:inline-block;margin-top:16px;font-size:13px;color:var(--accent);border:1px solid #c8dcdb;border-radius:10px;padding:1px 10px;background:var(--tint)}
-.downloads{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0 0}
-.dl{border:1px solid var(--edge);border-top:4px solid var(--edge);padding:22px 24px;background:#fff;display:flex;flex-direction:column}
-.dl.mine{border-top-color:var(--accent);background:#fbfdfd}
-.dl .os{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
-.dl .os em{font-style:normal;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted);margin-left:8px}
-.dl strong{display:block;font-size:26px;font-weight:600;margin:8px 0 4px}
-.dl small{color:var(--muted);font-size:14px}
-.button{display:block;margin-top:18px;padding:13px 16px;text-align:center;font-weight:600;font-size:16px;border-radius:4px;text-decoration:none;border:1px solid var(--accent);color:var(--accent);background:#fff}
-.button:hover{background:#eaf4f3}
-.dl.mine .button{background:var(--accent);color:#fff}
-.dl.mine .button:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
-.shot{margin:40px 0 0;border:1px solid var(--line)}
-.shot img{display:block;width:100%;height:auto}
-.caption{font-size:14px;color:var(--muted);margin:10px 0 0}
-h2{font-size:28px;font-weight:600;margin:56px 0 4px;letter-spacing:-.3px}
-.sub{color:var(--muted);font-size:16px;margin:0 0 22px}
-.install{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.install section{border:1px solid var(--line);padding:22px 24px}
-.install h3{margin:0 0 12px;font-size:19px;font-weight:600}
-.install ol{margin:0;padding-left:22px}
-.install li{margin:0 0 12px;font-size:16px}
-.install li:last-child{margin-bottom:0}
-.install .note{font-size:14px;color:var(--muted);margin:14px 0 0;border-top:1px solid var(--line);padding-top:12px}
-code{font-family:Menlo,Consolas,monospace;font-size:13.5px;background:var(--tint);border:1px solid #dbe6e5;border-radius:3px;padding:1px 5px}
-.cmd{display:flex;align-items:stretch;margin:10px 0 2px;border:1px solid var(--accent);border-radius:4px;overflow:hidden}
-.cmd pre{margin:0;flex:1;padding:11px 12px;font-family:Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;white-space:pre-wrap;word-break:break-all;background:#f3f8f7;color:var(--ink)}
-.cmd button{flex:none;width:76px;border:0;border-left:1px solid var(--accent);background:#fff;color:var(--accent);font:600 14px Arial,Helvetica,sans-serif;cursor:pointer}
-.cmd button:hover{background:#eaf4f3}
-.cmd button.done{background:var(--accent);color:#fff}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.features figure{margin:0}
-.features .frame{border:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
-.features img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
-.features figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
-.features figcaption b{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:2px}
-.inside{width:100%;border-collapse:collapse;font-size:15px}
-.inside th{text-align:left;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:0 14px 8px 0;border-bottom:1px solid var(--line)}
-.inside td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.inside td:first-child{color:var(--muted);width:150px}
-.safety{margin:28px 0 0;font-size:16px;border-left:4px solid var(--accent);padding:4px 0 4px 14px}
-footer{margin:56px 0 0;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
-footer p{margin:0 0 8px}
-@media(max-width:860px){main{padding:34px 22px 28px}h1{font-size:36px}.downloads,.install{grid-template-columns:1fr}.features{grid-template-columns:1fr}.bar{padding:0 16px}}
+/* One narrow column, like the claude.ai Lab Tools for Mac page: name and download first,
+   then the three install steps, then what it does. One switch picks Mac or Windows. */
+:root {
+  --bg: #f6f7f9; --card: #ffffff; --ink: #0d1117; --muted: #5a6270; --line: #dfe3e9;
+  --accent: #123f8c; --accent-ink: #ffffff; --code-bg: #0d1117; --code-ink: #e8ecf2;
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1116; --card: #161b22; --ink: #eef1f5; --muted: #a2acb9; --line: #2a313b;
+    --accent: #5b8def; --accent-ink: #0b0f15; --code-bg: #05070a; --code-ink: #e8ecf2; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-body);
+  padding: 48px max(16px, env(safe-area-inset-right, 0px)) 72px max(16px, env(safe-area-inset-left, 0px));
+}
+main { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.1; font-weight: 600; }
+h2 { font-size: 21px; font-weight: 600; }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+.muted { color: var(--muted); }
+.hero { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 24px; align-items: center; }
+.hero img { width: 96px; height: 96px; }
+.hero .lead { margin-top: 8px; font-size: 18px; color: var(--muted); max-width: 34em; }
+.get { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.os { display: inline-flex; background: var(--card); border: 1px solid var(--line); border-radius: 9px; padding: 3px; }
+.os button { font: 500 14px/1 var(--font-body); color: var(--muted); background: none; border: 0; border-radius: 7px; padding: 8px 14px; cursor: pointer; }
+.os button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.btn {
+  display: inline-block; font: 600 17px/1 var(--font-body); color: var(--accent-ink); background: var(--accent);
+  border: 0; border-radius: 10px; padding: 16px 26px; cursor: pointer; text-decoration: none;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:focus-visible, .copy:focus-visible, .os button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.meta { font: 14px/1.5 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+#dlmsg { min-height: 1.5em; font-size: 15px; }
+.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 22px; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; counter-increment: s; }
+.steps li::before {
+  content: counter(s); width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--ink);
+  display: grid; place-items: center; font: 600 15px/1 var(--font-display);
+}
+.steps li > div { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding-top: 4px; }
+.steps b { font-weight: 600; }
+.cmd { position: relative; background: var(--code-bg); color: var(--code-ink); border-radius: 10px; }
+.cmd pre { margin: 0; padding: 16px 92px 16px 16px; overflow-x: auto; font: 13.5px/1.55 var(--font-mono); white-space: pre-wrap; word-break: break-all; }
+.copy {
+  position: absolute; top: 10px; right: 10px; font: 600 13px/1 var(--font-body);
+  background: #ffffff; color: #0d1117; border: 0; border-radius: 7px; padding: 8px 12px; cursor: pointer;
+}
+kbd { font: 13px var(--font-mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; background: var(--card); }
+code { font: 14px var(--font-mono); }
+.works { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.works div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.works b { font-weight: 600; }
+.works span { font-size: 14.5px; color: var(--muted); }
+.notes { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+.stop { border-top: 1px solid var(--line); padding-top: 18px; font-size: 15px; }
+.stop b { font-weight: 600; }
+footer { font-size: 13.5px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+@media (max-width: 560px) {
+  body { padding-top: 28px; padding-bottom: 56px; }
+  .hero { grid-template-columns: 64px minmax(0, 1fr); gap: 16px; }
+  .hero img { width: 64px; height: 64px; }
+  .works { grid-template-columns: minmax(0, 1fr); }
+  .btn { width: 100%; text-align: center; }
+}
 </style>
 </head>
 <body>
-<header class="bar">
-  <a class="brand" href="./"><img src="assets/icon.png" alt="">Lab Tools</a>
-  <nav>
-    <a href="#install">Install</a>
-    <a href="https://github.com/hw116-byte/LabTool/releases">All releases</a>
-    <a href="https://github.com/hw116-byte/LabTool">GitHub</a>
-  </nav>
-</header>
-
 <main>
-  <h1>Lab Tools</h1>
-  <p class="lead">Watch, record, stimulate and view the 512-channel chip, on a Mac or a Windows PC. A built-in simulator lets you try every screen without hardware.</p>
-  <span class="version">V1 · built 7 Dec 2026, 14:26 CST</span>
-
-  <div class="downloads">
-    <div class="dl" id="dl-mac">
-      <span class="os">Mac<em id="mac-hint"></em></span>
-      <strong>Lab Tools for Mac</strong>
-      <small>121 MB · Apple silicon, installs with no internet · Intel Macs download Python while installing</small>
-      <a class="button" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip">Download for Mac</a>
+  <section class="hero">
+    <img src="assets/icon.png" alt="Lab Tools icon">
+    <div>
+      <h1>Lab Tools</h1>
+      <p class="lead">Watch, record, stimulate and view the chip's 512 channels on a Mac or a Windows PC, with a built-in simulator to practise on.</p>
     </div>
-    <div class="dl" id="dl-win">
-      <span class="os">Windows<em id="win-hint"></em></span>
-      <strong>Lab Tools for Windows</strong>
-      <small>108 MB · Windows 10 or 11, 64-bit · nothing to install</small>
-      <a class="button" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip">Download for Windows</a>
+  </section>
+
+  <section class="get" aria-label="Download">
+    <div class="os" role="group" aria-label="Computer">
+      <button type="button" data-os="mac" aria-pressed="true">Mac</button>
+      <button type="button" data-os="win" aria-pressed="false">Windows</button>
     </div>
-  </div>
+    <div class="row">
+      <a class="btn" id="dl" data-os-only="mac" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip">Download for Mac</a>
+      <a class="btn" id="dl-win" data-os-only="win" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip" hidden>Download for Windows</a>
+      <p class="meta" data-os-only="mac">V1 · 7 Dec 2026 · 121 MB · Apple silicon Mac</p>
+      <p class="meta" data-os-only="win" hidden>V1 · 7 Dec 2026 · 108 MB · Windows 10/11, 64-bit</p>
+    </div>
+    <p id="dlmsg" class="muted" role="status" aria-live="polite"></p>
+  </section>
 
-  <figure class="shot" style="margin-left:0;margin-right:0">
-    <img src="assets/live.png" width="2880" height="1800" alt="Lab Tools on a Mac, Live tab: all 512 channels in the channel-map layout, with one channel shown below in detail">
-  </figure>
-  <p class="caption">The Mac app's Live tab with the simulator: all 512 channels in their map positions, red numbers are stimulator channels, and the selected channel is shown below.</p>
+  <section style="display:flex;flex-direction:column;gap:18px">
+    <h2>Install in three steps</h2>
+    <ol class="steps" data-os-only="mac">
+      <li><div><p><b>Download</b> with the button above. It lands in your Downloads folder as <code>LabTools-mac.zip</code>.</p></div></li>
+      <li><div>
+        <p><b>Open Terminal</b> (press <kbd>⌘</kbd> <kbd>Space</kbd>, type Terminal, press Return), paste this line and press Return:</p>
+        <div class="cmd"><pre id="line">cd ~/Downloads &amp;&amp; if [ -f LabTools-mac.zip ]; then ditto -x -k LabTools-mac.zip ~; else ditto "Lab Tools" ~/"Lab Tools"; fi &amp;&amp; sh ~/"Lab Tools/Install Lab Tools.command"</pre><button class="copy" id="copy" type="button">Copy</button></div>
+        <p class="muted">It puts a <code>Lab Tools</code> folder in your home folder. Python, every package and Opal Kelly's FrontPanel come inside the download, so this takes about 30 seconds and needs no internet and no password.</p>
+      </div></li>
+      <li><div><p><b>Lab Tools opens</b> by itself. Next time, open <code>Lab Tools › softwares › Lab Tools</code> in your home folder, or drag it to the Dock. The Guide button has a one-minute tour and the step-by-step checklist.</p></div></li>
+    </ol>
+    <ol class="steps" data-os-only="win" hidden>
+      <li><div><p><b>Download</b> with the button above, then right-click <code>LabTools-windows.zip</code> and choose <b>Extract All</b>.</p></div></li>
+      <li><div><p><b>Open</b> <code>Lab Tools › softwares › stream_plotter.exe</code>. Nothing needs to be installed. If Windows says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>.</p></div></li>
+      <li><div><p><b>To record</b> from the headstage, install the <a href="https://ftdichip.com/drivers/d2xx-drivers/">FTDI D2XX USB driver</a> once. The simulator works without it.</p></div></li>
+    </ol>
+  </section>
 
-  <h2 id="install">Install</h2>
-  <p class="sub">Once per computer. Your recordings stay in the <code>data</code> folder inside Lab Tools.</p>
-  <div class="install">
-    <section>
-      <h3>Mac</h3>
-      <ol>
-        <li>Download <code>LabTools-mac.zip</code>. It goes to your Downloads folder.</li>
-        <li>Open <b>Terminal</b>, paste this line and press Return:
-          <div class="cmd">
-            <pre id="mac-cmd">cd ~/Downloads &amp;&amp; if [ -f LabTools-mac.zip ]; then ditto -x -k LabTools-mac.zip ~; else ditto "Lab Tools" ~/"Lab Tools"; fi &amp;&amp; sh ~/"Lab Tools/Install Lab Tools.command"</pre>
-            <button type="button" data-copy="mac-cmd">Copy</button>
-          </div>
-        </li>
-        <li>Lab Tools opens by itself, after about 30 seconds. Later, open <code>Lab Tools.app</code> from <code>~/Lab Tools/softwares</code>.</li>
-      </ol>
-      <p class="note">No password is needed. The app is not signed by Apple, so macOS blocks a double-click on the installer; the Terminal line avoids that. Keep the app inside the <code>Lab Tools</code> folder.</p>
-    </section>
-    <section>
-      <h3>Windows</h3>
-      <ol>
-        <li>Download <code>LabTools-windows.zip</code>, right-click it and choose <b>Extract All</b>.</li>
-        <li>Open <code>Lab Tools\softwares\stream_plotter.exe</code>. If Windows warns about an unknown app, choose <b>More info</b>, then <b>Run anyway</b>.</li>
-        <li>To record from the headstage, install the <a href="https://ftdichip.com/drivers/d2xx-drivers/">FTDI D2XX USB driver</a> once.</li>
-      </ol>
-      <p class="note">Keep the subfolders of <code>Lab Tools</code> together. The folder itself can be moved or renamed.</p>
-    </section>
-  </div>
+  <section style="display:flex;flex-direction:column;gap:14px">
+    <h2>What it does</h2>
+    <div class="works" data-os-only="mac">
+      <div><b>FPGA board · USB 3</b><span>Live view, recording and stimulation from the G-chip Direct LDO Carrier with the XEM8305. Opal Kelly's FrontPanel comes with it, for use with this board only.</span></div>
+      <div><b>SpikeGadgets headstage</b><span>Live, Record and chip settings through the MCU. Close Trodes first: one program at a time.</span></div>
+      <div><b>Simulator</b><span>Made-up data with planted neurons. Nothing is sent to any chip, so it is the place to learn the app.</span></div>
+      <div><b>View</b><span>Open recordings (.dat) on the probe map, pick channels with a click, and see which ones look like they have a neuron.</span></div>
+    </div>
+    <div class="works" data-os-only="win" hidden>
+      <div><b>Chip Control</b><span>The chip clock, amplifier reset, charge balancing, STIM_EN and the impedance test.</span></div>
+      <div><b>SPI Config</b><span>Set the stimulators, save the pattern as a CSV and program it into the chip.</span></div>
+      <div><b>Record and Batch</b><span>Record all 512 channels at 31.25 kS/s, with or without stimulation, or run a list of patterns.</span></div>
+      <div><b>Live and View</b><span>Watch the headstage live on the channel map or one probe shank, and plot saved recordings.</span></div>
+    </div>
+  </section>
 
-  <h2>What it does</h2>
-  <p class="sub">Pictures from the Mac app with the simulator.</p>
-  <div class="features">
-    <figure>
-      <a class="frame" href="assets/live.png" style="display:block"><img src="assets/live.png" alt="Live tab: map of all 512 channels" loading="lazy"></a>
-      <figcaption><b>Live</b>All 512 channels as they arrive. Click one to see it in detail, and record from the same screen.</figcaption>
-    </figure>
-    <figure>
-      <a class="frame" href="assets/shank.jpg" style="display:block"><img src="assets/shank.jpg" alt="Shank view: each contact at its place on the four probe shanks" loading="lazy"></a>
-      <figcaption><b>Shank view</b>Each contact at its height on the four probe shanks, with its latest spike.</figcaption>
-    </figure>
-    <figure>
-      <a class="frame" href="assets/stim.png" style="display:block"><img src="assets/stim.png" alt="Stimulate tab: stimulator grid and pulse editor" loading="lazy"></a>
-      <figcaption><b>Stimulate</b>Pick stimulator channels, draw the two-phase pulse, program the chip and fire.</figcaption>
-    </figure>
-  </div>
-
-  <h2>In each download</h2>
-  <p class="sub">Each download also has a <code>README.txt</code> with the details.</p>
-  <table class="inside">
-    <thead><tr><th></th><th>Mac</th><th>Windows</th></tr></thead>
-    <tbody>
-      <tr><td>Program</td><td>Lab Tools app: Live, Record, Stimulate, View and Sound timing, FPGA tools, simulator</td><td><code>stream_plotter.exe</code>: Chip Control, SPI Config, Record, Batch, Live and View</td></tr>
-      <tr><td>Hardware</td><td>SpikeGadgets headstage through the MCU; FPGA board (Opal Kelly XEM8305) over USB 3</td><td>Headstage over FTDI USB</td></tr>
-      <tr><td>Comes with</td><td>Python 3.12 and every package, Opal Kelly's FrontPanel runtime, the channel map</td><td>Helper programs, simulator, channel-map workbooks</td></tr>
-      <tr><td>Not included</td><td>FPGA design files (the board starts from its own flash), recordings, stimulation patterns</td><td>Recordings, stimulation patterns</td></tr>
-    </tbody>
-  </table>
-
-  <p class="safety"><b>Stimulation from the Mac is not verified for animal use.</b> Run the bench checklist with hardware and no animal first (<code>support/stream_plotter_mac/BENCH_CHECKLIST.txt</code>).</p>
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Good to know</h2>
+    <ul class="notes" data-os-only="mac">
+      <li>Recordings go to <code>Lab Tools/data</code>; USB 3 recordings from the FPGA board go to <code>LabTools_recordings</code> in your home folder.</li>
+      <li>The FPGA board loads its design from its own flash at power-up, so the download holds no FPGA files.</li>
+      <li>To update, delete the old <code>LabTools-mac.zip</code> from Downloads, download again and paste the same line. Your recordings stay.</li>
+      <li>On an Intel Mac the same line works, but it downloads Python (about 250 MB) instead of using the one inside.</li>
+    </ul>
+    <ul class="notes" data-os-only="win" hidden>
+      <li>Recordings go to <code>Lab Tools\data</code>, and stimulation patterns to <code>Lab Tools\spi_csv</code>.</li>
+      <li>Keep the subfolders of <code>Lab Tools</code> together. The folder itself can be moved or renamed.</li>
+      <li>The first start can take a little longer while Windows checks the program.</li>
+    </ul>
+    <p class="stop" data-os-only="mac"><b>Do not stimulate an animal from the Mac yet.</b> Run the bench checklist with hardware and no animal first.</p>
+  </section>
 
   <footer>
-    <p>Checksums and earlier builds: <a href="https://github.com/hw116-byte/LabTool/releases">GitHub releases</a>.</p>
-    <p>Third-party software in the Mac download: Python 3.12 (python-build-standalone) and its packages, each under its own licence; libusb (LGPL 2.1); Opal Kelly's FrontPanel 6.1.0 Python module, integrated for use with Opal Kelly devices only, with Opal Kelly's licence next to it.</p>
+    <p><a href="https://github.com/hw116-byte/LabTool/releases">All releases and checksums</a> · <a href="https://github.com/hw116-byte/LabTool">GitHub</a></p>
+    <p>The Mac download includes Python 3.12 and its packages, libusb (LGPL 2.1) and Opal Kelly's FrontPanel 6.1.0 module, each under its own licence; Opal Kelly's licence sits next to their module.</p>
   </footer>
 </main>
 
 <script>
 (function () {
-  var ua = navigator.userAgent || "", plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
-  var isWin = /Win/i.test(plat) || /Windows/i.test(ua);
-  var isMac = !isWin && (/Mac/i.test(plat) || /Macintosh/i.test(ua)) && !/iPhone|iPad/i.test(ua);
-  if (isMac) { document.getElementById("dl-mac").classList.add("mine"); document.getElementById("mac-hint").textContent = "· this computer"; }
-  else if (isWin) { document.getElementById("dl-win").classList.add("mine"); document.getElementById("win-hint").textContent = "· this computer"; }
-  else { document.getElementById("dl-mac").classList.add("mine"); document.getElementById("dl-win").classList.add("mine"); }
-  document.querySelectorAll("[data-copy]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var text = document.getElementById(b.dataset.copy).textContent;
-      var ok = function () { b.textContent = "Copied"; b.classList.add("done"); setTimeout(function () { b.textContent = "Copy"; b.classList.remove("done"); }, 1800); };
-      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(ok, function () { fallback(text); ok(); }); }
-      else { fallback(text); ok(); }
-    });
+  var buttons = document.querySelectorAll(".os button");
+  var msg = document.getElementById("dlmsg");
+  function show(os) {
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.os === os)); });
+    document.querySelectorAll("[data-os-only]").forEach(function (el) { el.hidden = el.dataset.osOnly !== os; });
+    msg.textContent = "";
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () { show(b.dataset.os); history.replaceState(null, "", b.dataset.os === "win" ? "#windows" : "#mac"); });
   });
-  function fallback(t) { var a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); } catch (e) {} a.remove(); }
+  var ua = navigator.userAgent || "", plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  var hash = location.hash.toLowerCase();
+  show(hash === "#windows" ? "win" : hash === "#mac" ? "mac" : (/Win/i.test(plat) || /Windows/i.test(ua)) ? "win" : "mac");
+
+  document.getElementById("dl").addEventListener("click", function () { msg.textContent = "Downloading to your Downloads folder. Then do step 2."; });
+  document.getElementById("dl-win").addEventListener("click", function () { msg.textContent = "Downloading to your Downloads folder. Then extract it (step 1)."; });
+
+  document.getElementById("copy").addEventListener("click", function () {
+    var b = this, text = document.getElementById("line").textContent;
+    function done(t) { b.textContent = t; setTimeout(function () { b.textContent = "Copy"; }, 1800); }
+    function selectLine() {
+      var range = document.createRange(); range.selectNodeContents(document.getElementById("line"));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(range);
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done("Copied"); }, function () { selectLine(); done("Select"); });
+    } catch (e) { selectLine(); done("Select"); }
+  });
 })();
 </script>
 </body>
