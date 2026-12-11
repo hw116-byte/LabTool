@@ -11,7 +11,7 @@ Software for the lab's 512-channel recording and stimulation setup: watch, recor
 | **Mac** | [**Download for Mac**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip) | 121 MB · Apple silicon (Intel works, needs internet to install) |
 | **Windows** | [**Download for Windows**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip) | 108 MB · Windows 10/11, 64-bit |
 
-V0.12.11.26 · 11 Dec 2026. New in the Mac app: stimulation and spike finding through the FPGA board (XEM8305, USB 3), support for the board's 1 GiB DDR4 stream buffer, Find a setting (Cmd+F), Spectrum view, Spikes only recording, and the SpikeGadgets 128 headstage. The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
+V0.12.11.26.2 · 11 Dec 2026. The live view from the FPGA board now reaches the screen in about 8 ms instead of 64 ms, with nothing lost. Also in the Mac app: stimulation and spike finding through the FPGA board (XEM8305, USB 3), support for the board's 1 GiB DDR4 stream buffer, Find a setting (Cmd+F), Spectrum view, Spikes only recording, and the SpikeGadgets 128 headstage. The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
 
 ## Install on a Mac
 
