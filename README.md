@@ -8,10 +8,10 @@ Software for the lab's 512-channel recording and stimulation setup: watch, recor
 
 | | | |
 |---|---|---|
-| **Mac** | [**Download for Mac**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip) | 121 MB · Apple silicon (Intel works, needs internet to install) |
+| **Mac** | [**Download for Mac**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip) | 134 MB · Apple silicon (Intel works, needs internet to install) |
 | **Windows** | [**Download for Windows**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip) | 108 MB · Windows 10/11, 64-bit |
 
-V0.12.11.26.3 · 11 Dec 2026. New: `labtools`, a command line for people and AI agents (`./labtools` in the Lab Tools folder; guide in `AGENTS.md`), and USB 3 spikes no longer keeps running when the board finds spikes without pause. The live view from the FPGA board reaches the screen in about 8 ms, with nothing lost. Also in the Mac app: stimulation and spike finding through the FPGA board (XEM8305, USB 3), support for the board's 1 GiB DDR4 stream buffer, Find a setting (Cmd+F), Spectrum view, Spikes only recording, and the SpikeGadgets 128 headstage. The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
+V0.12.12.26 · 12 Dec 2026. New: recordings can be saved as NWB files. File type on the Record tab picks the Lab Tools .dat, NWB (about 40 % of the size, the lab's layout; each file is checked against the recording byte for byte) or both; `./labtools recordings nwb` converts an existing recording. Also in the Mac app: `labtools`, a command line for people and AI agents (`./labtools` in the Lab Tools folder; guide in `AGENTS.md`). The live view from the FPGA board reaches the screen in about 8 ms, with nothing lost. Also in the Mac app: stimulation and spike finding through the FPGA board (XEM8305, USB 3), support for the board's 1 GiB DDR4 stream buffer, Find a setting (Cmd+F), Spectrum view, Spikes only recording, and the SpikeGadgets 128 headstage. The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
 
 ## Install on a Mac
 
@@ -22,7 +22,7 @@ V0.12.11.26.3 · 11 Dec 2026. New: `labtools`, a command line for people and AI 
 cd ~/Downloads && if [ -f LabTools-mac.zip ]; then ditto -x -k LabTools-mac.zip ~; else ditto "Lab Tools" ~/"Lab Tools"; fi && sh ~/"Lab Tools/Install Lab Tools.command"
 ```
 
-This puts the app in `~/Lab Tools`, checks that it works and opens it. On an Apple silicon Mac it takes about 30 seconds and needs no internet, because Python comes with the download. No password is needed. The app is not signed by Apple, so double-clicking the installer is blocked; the Terminal line avoids that.
+This puts the app in `~/Lab Tools`, checks that it works and opens it. On an Apple silicon Mac it takes under a minute and needs no internet, because Python comes with the download. No password is needed. The app is not signed by Apple, so double-clicking the installer is blocked; the Terminal line avoids that.
 
 After that, open `~/Lab Tools/softwares/Lab Tools.app`. Keep it inside the `Lab Tools` folder.
 
