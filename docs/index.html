@@ -106,7 +106,7 @@ footer { font-size: 13.5px; color: var(--muted); display: flex; flex-direction: 
       <a class="btn" id="dl" data-os-only="mac" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip">Download for Mac</a>
       <a class="btn" id="dl-win" data-os-only="win" href="https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip" hidden>Download for Windows</a>
       <p class="meta" data-os-only="mac">V0.12.12.26 · 12 Dec 2026 · 134 MB · Apple silicon Mac</p>
-      <p class="meta" data-os-only="win" hidden>V0.12.12.26 · 12 Dec 2026 · 108 MB · Windows 10/11, 64-bit</p>
+      <p class="meta" data-os-only="win" hidden>V0.12.15.26 · 15 Dec 2026 · 108 MB · Windows x64</p>
     </div>
     <p id="dlmsg" class="muted" role="status" aria-live="polite"></p>
   </section>
@@ -123,9 +123,9 @@ footer { font-size: 13.5px; color: var(--muted); display: flex; flex-direction: 
       <li><div><p><b>Lab Tools opens</b> by itself. Next time, open <code>Lab Tools › softwares › Lab Tools</code> in your home folder, or drag it to the Dock. The Guide button has a one-minute tour and the step-by-step checklist.</p></div></li>
     </ol>
     <ol class="steps" data-os-only="win" hidden>
-      <li><div><p><b>Download</b> with the button above, then right-click <code>LabTools-windows.zip</code> and choose <b>Extract All</b>.</p></div></li>
-      <li><div><p><b>Open</b> <code>Lab Tools › softwares › stream_plotter.exe</code>. Nothing needs to be installed. If Windows says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>.</p></div></li>
-      <li><div><p><b>To record</b> from the headstage, install the <a href="https://ftdichip.com/drivers/d2xx-drivers/">FTDI D2XX USB driver</a> once. The simulator works without it.</p></div></li>
+      <li><div><p><b>Download</b> with the button above, then right-click <code>LabTools-windows.zip</code> and choose <b>Extract All</b>. Pick a new folder you can write to.</p></div></li>
+      <li><div><p><b>Open</b> <code>Lab Tools › softwares › stream_plotter.exe</code>. Keep the folders together. Python is included.</p></div></li>
+      <li><div><p><b>Try the simulator</b> with hardware disconnected. In Live, switch Source from Board to <b>Simulator (no hardware)</b> before clicking <b>Start</b>. Click <b>Stop</b> to finish.</p></div></li>
     </ol>
   </section>
 
@@ -142,8 +142,8 @@ footer { font-size: 13.5px; color: var(--muted); display: flex; flex-direction: 
     <div class="works" data-os-only="win" hidden>
       <div><b>Chip Control</b><span>The chip clock, amplifier reset, charge balancing, STIM_EN and the impedance test.</span></div>
       <div><b>SPI Config</b><span>Set the stimulators, save the pattern as a CSV and program it into the chip.</span></div>
-      <div><b>Record and Batch</b><span>Record all 512 channels at 31.25 kS/s, with or without stimulation, or run a list of patterns.</span></div>
-      <div><b>Live and View</b><span>Watch the headstage live on the channel map or one probe shank, and plot saved recordings.</span></div>
+      <div><b>Record and Batch</b><span>Record all 512 channels at 31.25 kS/s. Batch can run a list of patterns or reuse the pattern already in the chip.</span></div>
+      <div><b>Live and View</b><span>Watch the channel map or one probe shank live. Review a .dat file by map, shank, ADC group or single channel.</span></div>
     </div>
   </section>
 
@@ -156,9 +156,10 @@ footer { font-size: 13.5px; color: var(--muted); display: flex; flex-direction: 
       <li>On an Intel Mac the same line works, but it downloads Python (about 250 MB) instead of using the one inside.</li>
     </ul>
     <ul class="notes" data-os-only="win" hidden>
+      <li>Open <b>Guide</b> for a quick tour. Use <b>Display options</b> in Live or View to change filters and scale.</li>
       <li>Recordings go to <code>Lab Tools\data</code>, and stimulation patterns to <code>Lab Tools\spi_csv</code>.</li>
-      <li>Keep the subfolders of <code>Lab Tools</code> together. The folder itself can be moved or renamed.</li>
-      <li>The first start can take a little longer while Windows checks the program.</li>
+      <li>Use Windows 11 or Windows 10 version 1809 or later (x64). For hardware access, install the <a href="https://ftdichip.com/drivers/d2xx-drivers/">FTDI D2XX USB driver</a>.</li>
+      <li>The app is unsigned. You can compare the ZIP with the <a href="https://github.com/hw116-byte/LabTool/releases/latest/download/SHA256SUMS.txt">release checksums</a>. Follow your lab’s software policy.</li>
     </ul>
     <p class="stop" data-os-only="mac"><b>Do not stimulate an animal from the Mac yet.</b> Run the bench checklist with hardware and no animal first.</p>
   </section>

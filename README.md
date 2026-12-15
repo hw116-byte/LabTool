@@ -9,9 +9,13 @@ Software for the lab's 512-channel recording and stimulation setup: watch, recor
 | | | |
 |---|---|---|
 | **Mac** | [**Download for Mac**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-mac.zip) | 134 MB · Apple silicon (Intel works, needs internet to install) |
-| **Windows** | [**Download for Windows**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip) | 108 MB · Windows 10/11, 64-bit |
+| **Windows** | [**Download for Windows**](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip) | 108 MB · Windows 11 or Windows 10 (1809 or later), x64 |
 
-V0.12.12.26 · 12 Dec 2026. New: recordings can be saved as NWB files. File type on the Record tab picks the Lab Tools .dat, NWB (about 40 % of the size, the lab's layout; each file is checked against the recording byte for byte) or both; `./labtools recordings nwb` converts an existing recording. Also in the Mac app: `labtools`, a command line for people and AI agents (`./labtools` in the Lab Tools folder; guide in `AGENTS.md`). The live view from the FPGA board reaches the screen in about 8 ms, with nothing lost. Also in the Mac app: stimulation and spike finding through the FPGA board (XEM8305, USB 3), support for the board's 1 GiB DDR4 stream buffer, Find a setting (Cmd+F), Spectrum view, Spikes only recording, and the SpikeGadgets 128 headstage. The Windows download is the same program as in V1. Checksums and earlier builds are on the [Releases page](https://github.com/hw116-byte/LabTool/releases).
+**[Windows V0.12.15.26](https://hw116-byte.github.io/LabTool/#windows) · 15 Dec 2026.** The six Windows tabs now share a light layout, with more room for traces and a Guide in the top bar. Live uses cyan traces on a dark background. Open Display options on Live or View to adjust filters and scale. Open a .dat recording in View to compare 16 channels on one ADC, inspect a single channel or see raw counts. Batch can reuse the pattern already in the chip. Windows saves .dat files.
+
+**Mac V0.12.12.26 · 12 Dec 2026.** The Mac ZIP is unchanged. It includes .dat and NWB recording, FPGA tools, the SpikeGadgets 128 headstage, Spectrum view, spike detection and the labtools command line. See AGENTS.md in the Mac download for the command guide.
+
+[Releases and checksums](https://github.com/hw116-byte/LabTool/releases)
 
 ## Install on a Mac
 
@@ -28,11 +32,11 @@ After that, open `~/Lab Tools/softwares/Lab Tools.app`. Keep it inside the `Lab 
 
 ## Install on Windows
 
-1. Download `LabTools-windows.zip`, right-click it and choose **Extract All**.
-2. Open `Lab Tools\softwares\stream_plotter.exe`. Nothing needs to be installed. If Windows warns about an unknown app, choose **More info → Run anyway**.
-3. For recording from the headstage, install the [FTDI D2XX USB driver](https://ftdichip.com/drivers/d2xx-drivers/) once.
+1. Download [LabTools-windows.zip](https://github.com/hw116-byte/LabTool/releases/latest/download/LabTools-windows.zip). Right-click it and choose **Extract All** into a new, writable folder.
+2. Keep the subfolders together and open `Lab Tools\softwares\stream_plotter.exe`. Python is included.
+3. For a first check with hardware disconnected, open **Live** and change **Source** from **Board** to **Simulator (no hardware)** before pressing **Start**. Press **Stop** when finished.
 
-Keep the subfolders of `Lab Tools` together. The folder can be moved or renamed.
+The simulator applies only to Live. For real hardware access, install the [FTDI D2XX USB driver](https://ftdichip.com/drivers/d2xx-drivers/). The app is unsigned. Check the ZIP against [SHA256SUMS.txt](https://github.com/hw116-byte/LabTool/releases/latest/download/SHA256SUMS.txt) and follow your lab’s software policy.
 
 ## What is in each download
 
